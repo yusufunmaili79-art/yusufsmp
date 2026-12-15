@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yusuf SMP | Ücretsiz Sunucu Merkezi</title>
+<style>
+:root{--bg:#101810;--panel:#1b2a1d;--panel2:#243927;--green:#69e36d;--mint:#b9ffb4;--muted:#b8c9b8;--line:#38543a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,#315b34 0,#172519 42%,#0d140e 100%);color:#f4fff2;font-family:Arial,Helvetica,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;border-bottom:1px solid #ffffff18;background:#0d160dcc;position:sticky;top:0;backdrop-filter:blur(10px);z-index:2}
+.logo{font-weight:900;letter-spacing:1px;font-size:20px}.logo span{color:var(--green)}nav a{color:#d9ead8;text-decoration:none;margin-left:22px;font-size:14px}
+.hero{padding:76px 7% 55px;text-align:center}.tag{display:inline-block;border:1px solid #5e995f;background:#1d3b20;color:var(--mint);padding:8px 14px;border-radius:99px;font-size:12px;font-weight:bold;letter-spacing:1px}
+h1{font-size:clamp(36px,6vw,66px);margin:20px 0 12px;line-height:1.05}h1 em{font-style:normal;color:var(--green)}.hero p{max-width:650px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.6}
+.wrap{max-width:1050px;margin:auto;padding:0 22px 70px}.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.card{background:linear-gradient(145deg,#203324,#17251a);border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 18px 50px #0005}.card h2{margin:0 0 8px;font-size:22px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 22px}
+label{display:block;font-size:13px;color:#d8e8d6;margin:15px 0 7px}input,select{width:100%;background:#101a12;border:1px solid #426346;color:white;padding:13px 14px;border-radius:10px;font-size:15px;outline:none}input:focus,select:focus{border-color:var(--green)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:0;border-radius:11px;padding:14px 18px;font-weight:800;cursor:pointer;font-size:15px}.primary{background:var(--green);color:#102012;width:100%;margin-top:20px}.primary:hover{filter:brightness(1.08)}.secondary{background:#2c4430;color:#eaffea;border:1px solid #507453}
+.notice{margin-top:16px;background:#2b301b;border:1px solid #77713a;color:#f5e9a7;border-radius:12px;padding:13px;font-size:13px;line-height:1.5}
+.feature{display:flex;gap:13px;align-items:flex-start;margin:20px 0}.ico{width:39px;height:39px;display:grid;place-items:center;background:#2b4a2d;border-radius:11px;font-size:20px;flex-shrink:0}.feature b{display:block;margin:2px 0 5px}.feature small{color:var(--muted);line-height:1.45}
+.serverbox{margin-top:20px;background:#101a12;border:1px dashed #527456;border-radius:12px;padding:16px;color:#cfe5cd;font-size:13px;line-height:1.6}
+footer{text-align:center;padding:25px;color:#91a791;border-top:1px solid #ffffff18;font-size:13px}
+#result{display:none;margin-top:16px;padding:14px;border:1px solid #5b965d;border-radius:12px;background:#18351d;color:#dfffe0;font-size:14px;line-height:1.5}
+@media(max-width:760px){nav{display:none}.grid{grid-template-columns:1fr}.hero{padding-top:55px}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="logo">⛏ <span>YUSUF</span> SMP</div><nav><a href="#olustur">Sunucu oluştur</a><a href="#ozellikler">Özellikler</a><a href="#bilgi">Nasıl çalışır?</a></nav></header>
+<section class="hero">
+<div class="tag">MINECRAFT SUNUCU MERKEZİ</div>
+<h1>Kendi dünyanı <em>kur.</em></h1>
+<p>Yusuf SMP Sunucu Merkezi taslağına hoş geldin! Sunucu ayarlarını seç, kendi oyun dünyan için bir oluşturma talebi hazırla.</p>
+</section>
+<main class="wrap">
+<div class="grid">
+<section class="card" id="olustur">
+<h2>🌍 Sunucu oluştur</h2><p class="sub">Sunucunun temel ayarlarını seç.</p>
+<form id="serverForm">
+<label>Sunucu adı</label><input id="serverName" maxlength="24" placeholder="Örn. Yusuf'un Dünyası" required>
+<div class="row">
+<div><label>Platform</label><select id="edition"><option>Java</option><option>Bedrock</option></select></div>
+<div><label>Minecraft sürümü</label><select id="version"><option>1.20.1</option><option>1.20.4</option><option>1.21.1</option><option>1.21.4</option></select></div>
+</div>
+<label>Oyun modu</label><select id="mode"><option>Survival</option><option>Creative</option><option>SkyBlock</option><option>Mini oyunlar</option></select>
+<button class="btn primary" type="submit">✨ Oluşturma talebi hazırla</button>
+</form>
+<div id="result"></div>
+<div class="notice">⚠️ Bu sürüm bir web sitesi taslağıdır. Form, ayarlarını gösteren örnek bir talep oluşturur; henüz gerçek Minecraft sunucusu başlatmaz.</div>
+</section>
+<aside class="card" id="ozellikler">
+<h2>🧱 Merkez özellikleri</h2><p class="sub">İlk sürümdeki kontrol paneli görünümü.</p>
+<div class="feature"><div class="ico">⚙️</div><div><b>Kolay kurulum</b><small>Java veya Bedrock ve Minecraft sürümünü seç.</small></div></div>
+<div class="feature"><div class="ico">🎮</div><div><b>Oyun modu seçimi</b><small>Survival, Creative ve SkyBlock seçenekleri.</small></div></div>
+<div class="feature"><div class="ico">🛡️</div><div><b>Oyuncu dostu panel</b><small>Sunucu ayarlarını tek yerde toplamayı hedefler.</small></div></div>
+<div class="serverbox" id="bilgi"><b>Gerçek sunucu nasıl çalışacak?</b><br>Sunucu açma özelliği için güvenli bir arka uç ve Minecraft sunucu barındırma altyapısı bağlanmalıdır. Bu bağlantı kurulmadan site yalnızca tasarım ve talep demosu olarak çalışır.</div>
+</aside>
+</div>
+</main>
+<footer>© 2026 Yusuf SMP · Minecraft topluluğu için hazırlanmıştır.</footer>
+<script>
+document.getElementById('serverForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('serverName').value.trim();
+ const edition=document.getElementById('edition').value;
+ const version=document.getElementById('version').value;
+ const mode=document.getElementById('mode').value;
+ const box=document.getElementById('result');
+ box.style.display='block';
+ box.innerHTML='<b>✅ Talep taslağın hazır!</b><br>Sunucu: '+escapeHtml(name)+'<br>Platform: '+edition+'<br>Sürüm: '+version+'<br>Oyun modu: '+mode+'<br><small>Bu bilgiler sadece bu sayfada gösterilir; gerçek sunucu henüz oluşturulmadı.</small>';
+});
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+</script>
+</body></html>
