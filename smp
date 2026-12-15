@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Yusuf SMP</title>
+<style>
+body {
+  background: #172719;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 30px;
+}
+h1 {
+  color: #55ff55;
+  font-size: 55px;
+}
+.box {
+  background: #263d29;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 15px;
+  max-width: 600px;
+}
+button {
+  background: #55ff55;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<h1>⛏ YUSUF SMP ⛏</h1>
+<h2>Minecraft Survival Sunucusu</h2>
+
+<div class="box">
+<h2>Sunucuya Katıl</h2>
+<p>IP: SUNUCU_IP_ADRESIN</p>
+<p>Sürüm: 1.20.1</p>
+</div>
+
+<div class="box">
+<h2>🌍 Sunucu Özellikleri</h2>
+<p>⚔️ Survival</p>
+<p>💰 Ekonomi</p>
+<p>🏪 Market</p>
+<p>🏡 SkyBlock</p>
+</div>
+
+<div class="box">
+<h2>📜 Kurallar</h2>
+<p>Hile kullanmak yasaktır.</p>
+<p>Oyunculara saygılı ol.</p>
+<p>Hırsızlık yapma.</p>
+</div>
+
+<h2>Yusuf SMP'ye Hoş Geldin!</h2>
+
+</body>
+</html>
